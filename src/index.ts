@@ -81,7 +81,7 @@ export default defineIntegration<State>({
   emptyState: { folders: [], running: false },
   migrations: { 2: (v2: { running?: boolean }) => ({ folders: [], running: !!v2?.running }) },
   manifest: {
-    id: 'com.focus.vscode',
+    id: 'sh.snapback.vscode',
     name: 'VS Code',
     version: '1.0.0',
     schemaVersion: 3,

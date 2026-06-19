@@ -1,6 +1,6 @@
 # VS Code
 
-A Snapback integration (`com.focus.vscode`). Reopens your VS Code windows and project folders on restore.
+A Snapback integration (`sh.snapback.vscode`). Reopens your VS Code windows and project folders on restore.
 
 ## Build
 
